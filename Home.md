@@ -4,7 +4,9 @@ Kröfur lagðar hér: [vef2-2026-h1 Kröfulýsing](https://github.com/vefforritu
 
 Okkar verkefni mun vera byggð á viðburðaplan frá: [vef1-2022-h2](https://github.com/vefforritun/vef1-2022-h2)
 
-🔲 ✅
+🔲 Óklárað.
+🛠️ er unnið á.
+✅ Klárað.
 
 ### Gagnagrunnur og gögn 🔲 
  * Nota skal postgres gagnagrunn og setja upp a.m.k. sex töflur sem tengjast á einhvern máta.
