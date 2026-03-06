@@ -4,12 +4,15 @@ Kröfur lagðar hér: [vef2-2026-h1 Kröfulýsing](https://github.com/vefforritu
 
 Okkar verkefni mun vera byggð á viðburðaplan frá: [vef1-2022-h2](https://github.com/vefforritun/vef1-2022-h2)
 
+
 🔲 Óklárað.
+
 🛠️ er unnið á.
+
 ✅ Klárað.
 
-### Gagnagrunnur og gögn 🔲 
- * Nota skal postgres gagnagrunn og setja upp a.m.k. sex töflur sem tengjast á einhvern máta.
+### Gagnagrunnur og gögn 🛠️ 
+ * Nota skal postgres gagnagrunn og setja upp a.m.k. sex töflur sem tengjast á einhvern máta.✅
  * Nota skal viðeigandi virkni til að merkja dálka, t.d.
    * Setja sem auðkenni (primary key).
    * Merkja tengingar (foreign key).
@@ -31,7 +34,7 @@ Okkar verkefni mun vera byggð á viðburðaplan frá: [vef1-2022-h2](https://gi
    * Allar niðurstöður sem geta skilað mörgum færslum (fleiri en 10) skulu skila síðum.
    * Ef villur koma upp skal skila 400 með viðeigandi villuskilaboðum.
    * Huga að samræmi á heitum, slóðum og villuskilaboðum.
-### Notendaumsjón 🔲 
+### Notendaumsjón 🛠️ 
 * Setja skal upp notendaumsjón sem skiptist a.m.k. í tvennt: óauðkenndan notanda og stjórnanda. Geyma skal a.m.k. fyrir hvern notanda:
   * Auðkenni, t.d. netfang eða notendanafn.
   * Lykilorð, geymt á öruggan máta.
@@ -46,7 +49,7 @@ Ekki þarf að útfæra:
 1. Staðfesting á netfangi.
 2. „Týnt lykilorð“ virkni.
 
-### Myndastuðningur 🔲 
+### Myndastuðningur 🛠️ 
 Allar myndir skal geyma í [Cloudinary](https://cloudinary.com/) eða [imgix](https://imgix.com/), bæði þær sem settar eru upp í byrjun og þær sem sendar eru inn gegnum vefþjónustu.
 
 Aðeins ætti að leyfa myndir af eftirfarandi tegundum (mime type):
@@ -67,8 +70,8 @@ krifa skal próf (test) fyrir a.m.k.:
 
 Í README skal tiltaka hvernig test eru keyrð. ✅
 
-### Öryggi 🔲 
+### Öryggi 🛠️  
 Almennt skal huga að öryggi m.t.t. OWASP top 10. Þetta á sérstaklega við notendaumsjón og þegar tekið er við gögnum.
 
-### Hýsing 🔲 
+### Hýsing 🛠️  
 Setja skal upp vefinn í hýsingu (t.d. Render eða Railway) sem er tengd við GitHub með postgres settu upp.
