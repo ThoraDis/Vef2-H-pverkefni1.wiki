@@ -42,7 +42,7 @@ Okkar verkefni mun vera byggð á viðburðaplan frá: [vef1-2022-h2](https://gi
   * Óauðkenndur notandi getur skoðað einhver gögn og framkvæmt a.m.k. eina aðgerð.
   * Stjórnendur geta breytt, bætt við, og eytt efni (CRUD aðgerðir.)
   * Nota skal JWT token og geyma notendur í gagnagrunni. Útfæra þarf auðkenningu, nýskráningu notanda og middleware sem passar upp á heimildir stjórnenda.
-  * Útbúa skal í byrjun einn stjórnanda með notandanafn admin og þekkt lykilorð, skrá skal lykilorð í README verkefnis.
+  * Útbúa skal í byrjun einn stjórnanda með notandanafn admin og þekkt lykilorð, skrá skal lykilorð í README verkefnis. ✅
   * Notið pakka til að setja upp auðkenningu, t.d. [passport fyrir express](https://www.passportjs.org/) eða [Better Auth með Hono](https://hono.dev/examples/better-auth).
 
 Ekki þarf að útfæra:
